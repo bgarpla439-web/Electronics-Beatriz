@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos Nintendo Switch - Electronics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <style>
+        /* Estilos Personalizados - ¡Mantenemos los mismos para asegurar el mismo tamaño! */
+        .juegos-section {
+            padding: 40px 0;
+            background-color: #f8f9fa; 
+        }
+
+        .card-juego {
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff;
+   
+}
+
+        .card-juego:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-img-top-container {
+            display: block; 
+        }
+
+        /* La clave para el mismo tamaño: altura fija y object-fit: cover */
+       .card-img-top {
+    width: 100%;
+    height: 200px; /* Tamaño más compacto */
+    /* Usamos 'contain' si quieres ver todo el arte de la caja */
+    object-fit: contain; 
+}
+        
+       .card-body {
+    padding: 10px 5px; /* Relleno más ajustado */
+    text-align: center;
+}
+        
+        .card-title a {
+            color: #001f3f !important; /* Azul Marino */
+            font-weight: 700;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .card-title a:hover {
+            color: #ff8c00 !important; /* Naranja en hover */
+        }
+
+        .card-text-price {
+            color: #ff8c00; /* Naranja */
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+ 
+        /* Estilo para el botón de búsqueda en la Navbar oscura */
+        .navbar .btn-outline-success {
+            color: #ff8c00; /* Texto naranja */
+            border-color: #ff8c00; /* Borde naranja */
+        }
+        
+        .navbar .btn-outline-success:hover {
+            background-color: #ff8c00; /* Fondo naranja */
+            color: #001f3f; /* Texto azul oscuro */
+        }
+
+/* Estilo para el ícono del carrito (NUEVO) */
+.cart-icon {
+    color: #ff8c00; /* Naranja */
+    margin-left: 10px; /* Separación de la barra de búsqueda */
+    transition: color 0.2s;
+}
+
+.cart-icon:hover {
+    color: #ffffff; /* Blanco en hover */
+}
+
+/* Estilos para centrar verticalmente los elementos del Dropdown */
+.dropdown-menu-dark li a {
+    padding-top: 10px;    /* Aumenta el padding superior */
+    padding-bottom: 10px; /* Aumenta el padding inferior */
+}
+
+/* Opcional: Aumentar el ancho del menú si es necesario para el nuevo padding */
+.dropdown-menu-dark {
+    min-width: 12rem; /* Aumenta ligeramente el ancho por defecto de Bootstrap (que es 10rem) */
+}
+
+    </style>
+</head>
+<body>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+    <a class="navbar-brand" href="#">Electronics</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDarkDropdown" aria-controls="navbarNavDarkDropdown" aria-expanded="false" aria-label="Toggle navigation">
+ <span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNavDarkDropdown">
+ <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Productos
+ </a>
+<ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="best-sellers.html">Best Sellers</a></li>
+                    <li><a class="dropdown-item" href="juegos.html">Juegos Nintendo Switch</a></li>
+        </ul>
+    </li>
+</ul>
+                <div class="d-flex align-items-center"> 
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search"/>
+             <button class="btn btn-outline-success" type="submit">Buscar</button>
+ </form>
+
+            <a href="#" class="cart-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+    </svg>
+    </a>
+ </div>
+
+ </div>
+ </div>
+</nav>
+    
+    <main class="juegos-section">
+        <div class="container">
+            <h1 class="text-center mb-5" style="color: #001f3f;">Best Sellers</h1>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                
+                <div class="col">
+  <div class="card card-juego shadow-sm">
+    
+    <img src="sandisk.png" class="card-img-top" alt="The Legend of Zelda: Tears of the Kingdom">
+
+    <div class="card-body">
+      <h5 class="card-title">
+        <a>Sandisk Extreme Micro SDXC 64GB - Tarjeta Memoria</a>
+      </h5>
+      <p class="card-text card-text-price">10,00 €</p>
+    </div>
+  </div>
+</div>
+
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="auriculares-rojo.png" class="card-img-top" alt="Mario Kart 8 Deluxe">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Auriculares de botón Energy System</a>
+                            </h5>
+                            <p class="card-text card-text-price">7,99 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="teclado-blanco.png" class="card-img-top" alt="Teclado blanco">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Teclado blanco</a>
+                            </h5>
+                            <p class="card-text card-text-price">13,99 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="raton.png" class="card-img-top" alt="Raton Gamer">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Ratón Gamer</a>
+                            </h5>
+                            <p class="card-text card-text-price">15,99 €</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-4">
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="switch.png" class="card-img-top" alt="Nintendo Switch">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Nintendo Switch</a>
+                            </h5>
+                            <p class="card-text card-text-price">299,99 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="auriculares-negros.png" class="card-img-top" alt="Auriculares diadema">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Auriculares negros Energy System</a>
+                            </h5>
+                            <p class="card-text card-text-price">19,99 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="samsung-a16.png" class="card-img-top" alt="Samsung Galaxy a16">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Samsung Galaxy a16</a>
+                            </h5>
+                            <p class="card-text card-text-price">199,99 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-juego shadow-sm">
+                            <img src="teclado.png" class="card-img-top" alt="Teclado">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a>Teclado</a>
+                            </h5>
+                            <p class="card-text card-text-price">8,99 €</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </main>
+  <footer class="container py-5">
+        <div class="row">
+            <div class="col-12 col-md">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="d-block mb-2" role="img" viewBox="0 0 24 24">
+                    <title>Product</title>
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83m13.79-4l-5.74 9.94"></path>
+                </svg>
+                <small class="d-block mb-3 text-body-secondary">&copy;2017–2025</small>
+            </div>
+            <div class="col-6 col-md">
+                <h5>Atención al cliente</h5>
+                <ul class="list-unstyled text-small">
+                    <li><a class="link-secondary text-decoration-none" href="#">Contáctanos</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Pedidos</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Devoluciones</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Servicio técnico</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Reservas</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Envíos</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md">
+                <h5>Conócenos</h5>
+                <ul class="list-unstyled text-small">
+                    <li><a class="link-secondary text-decoration-none" href="#">Quiénes somos</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Folletos</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Tarjeta de socio</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Trabaja con nosotros</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md">
+                <h5>Síguenos</h5>
+                <ul class="list-unstyled text-small">
+                    <li><a class="link-secondary text-decoration-none" href="#">Instagram</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Tik Tok</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Facebook</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Youtube</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md">
+                <h5>Métodos de pago</h5>
+                <ul class="list-unstyled text-small">
+                    <li><a class="link-secondary text-decoration-none" href="#">Tarjeta bancaria</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Bizum</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Paypal</a></li>
+                    <li><a class="link-secondary text-decoration-none" href="#">Transferencia bancaria</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
